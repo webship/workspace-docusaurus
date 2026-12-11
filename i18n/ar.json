@@ -1,0 +1,12 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos), made with create-docusaurus": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos)، مُنشأ بـ create-docusaurus",
+  "\"` npm,": "\"` يشغّل npm،",
+  "\"` runs the docusaurus CLI in it, `--npm \"": "\"` يشغّل فيه واجهة أوامر docusaurus، و`--npm \"",
+  "` says what the site is; `--run \"": "` يبيّن ماهية الموقع؛ و`--run \"",
+  "` sets up webship-js with the Docusaurus step pack; `--run` runs the suite. A documentation site has no accounts.": "` يُعدّ webship-js مع حزمة خطوات Docusaurus؛ و`--run` يشغّل مجموعة الاختبارات. لا حسابات في موقع التوثيق.",
+  "`bash cmd-docusaurus-project.sh": "`bash cmd-docusaurus-project.sh",
+  "`bash cmd-tools-docusaurus-cli.sh": "`bash cmd-tools-docusaurus-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "It runs in a container like every other project (DDEV project type generic, the site in site/, Node.js 24, its production build served by the web container) at https://": "يعمل في حاوية مثل أي مشروع آخر (مشروع DDEV من النوع generic، والموقع في site/، وNode.js 24، وبناؤه الإنتاجي تقدّمه حاوية الويب) على https://",
+  "Docusaurus": "Docusaurus"
+}
