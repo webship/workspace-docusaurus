@@ -1,5 +1,9 @@
 # @webship.co/workspace-docusaurus
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-docusaurus) · [GitHub](https://github.com/webship/workspace-docusaurus) · [Issues](https://github.com/webship/workspace-docusaurus/issues) · [Releases](https://github.com/webship/workspace-docusaurus/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/docusaurus) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Docusaurus for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Docusaurus documentation site in a container with `create-docusaurus` (the classic
 template, in TypeScript) — as the template makes it, with versions of its docs, a second language and
@@ -16,7 +20,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the way the Gatsby and Astro plugins serve theirs: a generic container project whose web container
 serves the production build.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -25,6 +29,8 @@ bash core/scripts/plugins.sh --activate docusaurus --with-needs                 
 bash core/scripts/plugins.sh --install docusaurus                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure docusaurus                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require docusaurus --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -91,6 +97,10 @@ only this:
 | Getting the code | `wp core download` | `create-docusaurus <name> classic --typescript` at the release asked for (`--docusaurus-version`, 3.10.2 by default) |
 | Install | `wp core install` | `docusaurus build` (every language), then `docusaurus serve` |
 | Accounts | WP-CLI | None: a documentation site has no accounts |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## The commands
 
